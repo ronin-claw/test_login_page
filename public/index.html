@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bitsom Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="card">
+        <div class="brand">
+          <p class="eyebrow">Bitsom Access</p>
+          <h1>Welcome back</h1>
+          <p class="subtle">Sign in with your user ID and password to continue.</p>
+        </div>
+
+        <form id="login-form" class="panel">
+          <label class="field">
+            <span>User ID</span>
+            <input id="userId" name="userId" type="text" placeholder="bitsom" autocomplete="username" required />
+          </label>
+
+          <label class="field">
+            <span>Password</span>
+            <input
+              id="password"
+              name="password"
+              type="password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required
+            />
+          </label>
+
+          <p id="message" class="message" aria-live="polite"></p>
+
+          <button id="submit-button" type="submit">Login</button>
+        </form>
+
+        <section id="hello-panel" class="panel hello hidden" aria-live="polite">
+          <p class="eyebrow">Authenticated</p>
+          <h2 id="hello-title">Hello!</h2>
+          <p class="subtle">You are now signed in to the demo app.</p>
+          <button id="logout-button" type="button" class="secondary">Logout</button>
+        </section>
+
+        <aside class="hint">
+          Demo credentials: <strong>bitsom</strong> / <strong>househelp</strong>
+        </aside>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
